@@ -1,8 +1,10 @@
-from typing import Optional
 from src.masking import get_mask_card_number, get_mask_account
+
 from datetime import datetime
 
+
 def mask_account_card(info: str) -> str:
+
     # Парсим входящую строку, предполагая два элемента (название и номер)
     parts = info.split(' ')
 
