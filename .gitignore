@@ -1,1 +1,5 @@
-touch .gitignoreecho 'pycache/' >> .gitignoreecho '.idea/' >> .gitignoreecho '.pyc' >> .gitignoreecho '~' >> .gitignoreecho '.DS_Store' >> .gitignore
+__pycache__/
+.idea/
+*.pyc
+*~
+.DS_Store
