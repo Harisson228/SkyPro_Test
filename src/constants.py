@@ -1,0 +1,9 @@
+# src/constants.py
+
+CARD_NUMBER_MASK_LENGTH = 4
+ACCOUNT_MIN_LENGTH = 12
+MAX_ACCOUNT_MASKED_DIGITS = 18
+SCREEN_RESOLUTION = (640, 480)
+SOURCE_FILE_PATH = '/docs/source/data.txt'
+API_SOURCE_URL = 'https://sky.pro/api/load-data/'
+SYMBOLS_PER_PAGE = 1800

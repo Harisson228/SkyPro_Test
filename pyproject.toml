@@ -1,9 +1,9 @@
 [tool.poetry]
 
-name = "skypro-bank-widget"
+name = "skypro_bank_widget"
 version = "0.1.0"
 description = ""
-authors = ["Your Name <you@example.com>"]
+authors = ["harisson"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
