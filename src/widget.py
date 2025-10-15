@@ -1,3 +1,4 @@
+#src/widget.py
 from src.masking import get_mask_card_number, get_mask_account
 
 from datetime import datetime
@@ -10,7 +11,7 @@ def mask_account_card(info: str) -> str:
 
     # Проверяем валидность входящей строки
     if len(parts) != 2 or not all(part.strip() for part in parts):
-        raise ValueError("Invalid format of input string")
+        raise ValueError('Invalid format of input string')
 
     _, number = parts
 
